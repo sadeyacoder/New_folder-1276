@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Phone Contact</title>
+</head>
+
+<body>
+
+    <h1>My Phone Contact</h1>
+
+    <script>
+
+        // Creating a contact object
+        var contact = {
+            name: "Ali",
+            phone: "9876543210",
+            email: "ali@gmail.com",
+            city: "Srinagar"
+        };
+
+        // Displaying details using dot notation
+        document.write("<h3>Using Dot Notation</h3>");
+
+        document.write("Name: " + contact.name + "<br>");
+        document.write("Phone: " + contact.phone + "<br>");
+        document.write("Email: " + contact.email + "<br>");
+        document.write("City: " + contact.city + "<br>");
+
+        // Displaying details using bracket notation
+        document.write("<h3>Using Bracket Notation</h3>");
+
+        document.write("Name: " + contact["name"] + "<br>");
+        document.write("Phone: " + contact["phone"] + "<br>");
+        document.write("Email: " + contact["email"] + "<br>");
+        document.write("City: " + contact["city"] + "<br>");
+
+    </script>
+
+</body>
+</html>
