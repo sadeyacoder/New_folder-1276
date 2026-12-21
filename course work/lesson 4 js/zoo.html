@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Zoo</title>
+</head>
+
+<body>
+
+    <h1>Welcome to My Zoo!</h1>
+
+    <p>Click the button to open the zoo and see the animals.</p>
+
+    <!-- Three empty animal zones -->
+    <h2>Animal Zones</h2>
+
+    <div id="zone1"></div>
+    <div id="zone2"></div>
+    <div id="zone3"></div>
+
+    <br>
+
+    <button onclick="openZoo()">Open the Zoo!</button>
+
+    <h3 id="total"></h3>
+
+    <p id="status"></p>
+
+    <script>
+
+        // Creating a function
+        function openZoo() {
+
+            // Adding animals to the zones
+            document.getElementById("zone1").innerHTML = "Lion";
+            document.getElementById("zone2").innerHTML = "Elephant";
+            document.getElementById("zone3").innerHTML = "Giraffe";
+
+            // Counting total animals
+            var animals = 3;
+
+            document.getElementById("total").innerHTML =
+            "Total Animals: " + animals;
+
+            // Changing background colour
+            document.body.style.backgroundColor = "lightgreen";
+
+            // Changing page title
+            document.title = "Zoo is Open!";
+
+            // Displaying status message
+            document.getElementById("status").innerHTML =
+            "The Zoo is now OPEN! Enjoy watching the animals.";
+
+        }
+
+    </script>
+
+</body>
+</html>
