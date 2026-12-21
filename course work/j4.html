@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Function Expression</title>
+</head>
+
+<body>
+
+    <h1>JavaScript Function Expression</h1>
+
+    <p>Click the button to calculate the sum of two numbers.</p>
+
+    <button onclick="addNumbers()">Calculate Sum</button>
+
+    <p id="result"></p>
+
+    <script>
+
+        // Storing a function in a variable
+        var addNumbers = function() {
+
+            var num1 = 20;
+            var num2 = 10;
+
+            var sum = num1 + num2;
+
+            document.getElementById("result").innerHTML =
+            "The sum is: " + sum;
+
+        };
+
+    </script>
+
+</body>
+</html>
